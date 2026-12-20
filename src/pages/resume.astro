@@ -100,9 +100,12 @@ const { Content } = await resume.render();
     color: var(--ink-soft);
   }
 
-  :global(.resume-content .detail) {
-    margin-top: 0.8rem;
-    color: var(--ink-soft);
+  :global(.resume-content .role li p) {
+    margin: 0;
+  }
+
+  :global(.resume-content .role li + li) {
+    margin-top: 0.6rem;
   }
 
   :global(.resume-content .skills) {

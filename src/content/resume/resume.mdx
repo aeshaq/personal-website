@@ -1,6 +1,6 @@
 ---
 title: "Resume"
-updated: 2025-01-18
+updated: 2026-12-19
 ---
 
 ## Experience
@@ -8,37 +8,73 @@ updated: 2025-01-18
 <article class="role">
   <div class="role-header">
     <div>
-      <h3>Software Development Engineer</h3>
+      <h3>Software Development Engineer II</h3>
       <p>Amazon · Vancouver, BC</p>
     </div>
-    <span>June 2024 – Present</span>
+    <span>Sep 2026 – Present</span>
   </div>
   <ul>
     <li>
-      Co-Led the payment methods implementation of BACS (Bankers Automated Clearing System) in AWS,
-      implementing authorization flows, mandate setup, idempotent state machines, and fault-tolerant retries to expand
-      AWS into the UK bank-debit market and lower payment processing costs.
+      Architected an event-driven HR data cache to avoid up to <strong>1K TPS</strong> of synchronous dependency
+      traffic while serving bursty meeting workloads at <strong>300 ms P90 end-to-end latency</strong>.
+      Combined SNS updates, nightly backfills, batch reads, retries, and fallbacks.
     </li>
     <li>
-      Coordinated integration across 6+ AWS systems (Processing, Collections, Fraud/Risk, Policy, Console),
-      running design reviews and ensuring compliance requirements were met to deliver a secure and scalable BACS
-      launch expected to support hundreds of thousands of annual transactions.
+      Designed an agentic code review system with blast-radius classification, risk-based approvals, service-aware
+      AI reviewers, and automated low-risk merges, reducing pull requests requiring human review by <strong>40%</strong>.
     </li>
     <li>
-      Architected a region-agnostic infrastructure deployment system for the AWS European Sovereign Cloud,
-      reducing deployment time to any new region from 6 weeks to under a day.
+      Designed and built an attendee intelligence platform for <strong>1M+ employees</strong>, generating
+      <strong>23 personalized insights</strong> from HR and meeting-history data. Owned Java/Lambda, DynamoDB,
+      React, infrastructure, security, and service integrations end-to-end.
     </li>
     <li>
-      Engineered a pre-charge MFA validation system to reduce fraudulent charge-backs, leading to a
-      $200K/month reduction in losses.
+      Developing cross-service context aggregation for AI agents, retrieving design docs, team knowledge, and
+      historical meeting transcripts to ground summarization and question answering.
+    </li>
+  </ul>
+</article>
+
+<article class="role">
+  <div class="role-header">
+    <div>
+      <h3>Software Development Engineer I</h3>
+      <p>Amazon · Vancouver, BC</p>
+    </div>
+    <span>Jun 2024 – Aug 2026</span>
+  </div>
+  <ul>
+    <li>
+      Co-led AWS BACS bank-debit integration across <strong>6+ systems</strong>, implementing authorization flows,
+      mandate management, idempotent state machines, and fault-tolerant retries to support compliant UK
+      payments and hundreds of thousands of annual transactions.
     </li>
     <li>
-      Improved reliability and consistency across 50+ CI/CD pipelines by adding retries, strengthening dependency handling,
-      and introducing test suites, reducing deployment cycles from 60+ days to under 5 days.
+      Reduced AWS payment chargeback losses by <strong>$200K/month</strong> by implementing pre-charge
+      multi-factor authentication (MFA) validation.
     </li>
     <li>
-      Mentored an intern through architectural reviews and technical coaching, resulting in meaningful
-      production-level contributions and a return offer.
+      Architected region-agnostic infrastructure automation for AWS European Sovereign Cloud using
+      dependency graphs, automated provisioning, and code generation, reducing new-region deployment time
+      from <strong>6 weeks to under 1 day</strong>.
+    </li>
+    <li>
+      Improved reliability across <strong>50+ CI/CD pipelines</strong> through retries, dependency management, and
+      automated testing, reducing time to reach the final production stage from <strong>50+ days to under 5 days</strong>.
+    </li>
+    <li>
+      Designed and launched LLM summary verbosity customization across APIs, user preferences, and generation
+      pipelines using modular prompts, A/B testing, and AppConfig for staged rollout and rollback.
+      Reached <strong>100K+ customized summaries/week</strong> with <strong>~30–40% adoption</strong>.
+    </li>
+    <li>
+      Built an LLM-as-a-judge evaluation pipeline spanning <strong>1M+ meetings/month</strong>, comparing summaries
+      against transcripts to detect inaccuracies and omissions. Incorporated detailed-summary context to
+      improve meeting classification and reduce unnecessary summary blocking.
+    </li>
+    <li>
+      Mentored an engineering intern through architectural reviews and technical coaching. The intern delivered
+      production contributions and received a return offer.
     </li>
   </ul>
 </article>
@@ -49,50 +85,12 @@ updated: 2025-01-18
       <h3>Software Development Engineer Intern</h3>
       <p>Amazon · Vancouver, BC</p>
     </div>
-    <span>May 2023 – August 2023</span>
+    <span>May 2023 – Aug 2023</span>
   </div>
   <ul>
     <li>
-      Built and deployed a scalable notification service for internal customer workflows, reaching
-      500K+ users and increasing feature adoption.
-    </li>
-    <li>
-      Developed a serverless architecture using AWS Batch, DynamoDB, and S3, reducing message processing
-      time by 30%.
-    </li>
-  </ul>
-</article>
-
-<article class="role">
-  <div class="role-header">
-    <div>
-      <h3>Data Engineer Intern</h3>
-      <p>Olympic Industries · Vancouver, BC</p>
-    </div>
-    <span>Jan 2023 – April 2023</span>
-  </div>
-  <ul>
-    <li>Implemented anomaly detection in trading data, reducing trading errors by 15%.</li>
-    <li>
-      Automated daily commodity market reports, delivering insights that enhanced strategic decision-making.
-    </li>
-  </ul>
-</article>
-
-<article class="role">
-  <div class="role-header">
-    <div>
-      <h3>Development Support</h3>
-      <p>Keywords Studios (Electronic Arts) · Vancouver, BC</p>
-    </div>
-    <span>May 2022 – August 2022</span>
-  </div>
-  <ul>
-    <li>
-      Tested gameplay features on FIFA 23, documenting bugs through QA reports to improve release stability.
-    </li>
-    <li>
-      Maintained the QA pipeline for FIFA 23, managing bug lifecycles and streamlining testing cycles.
+      Launched a notification service for <strong>500K+ internal users</strong>, reducing processing time by
+      <strong>30%</strong>.
     </li>
   </ul>
 </article>
@@ -103,15 +101,10 @@ updated: 2025-01-18
   <div class="role-header">
     <div>
       <h3>University of British Columbia</h3>
-      <p>Bachelor of Science in Computer Science</p>
+      <p>Bachelor of Science in Computer Science · Vancouver, BC</p>
     </div>
-    <span>April 2024</span>
+    <span>Apr 2024</span>
   </div>
-  <p class="detail">
-    Relevant courses: Intermediate Algorithms and Data Structures, Computer Systems, Relational Databases,
-    Operating Systems, Software Engineering, Machine Learning and Data Mining, Computer Vision,
-    Computer Networking
-  </p>
 </article>
 
 ## Technical Skills
@@ -122,14 +115,19 @@ updated: 2025-01-18
     <p>Java, Python, TypeScript, Ruby</p>
   </div>
   <div class="role skill-card">
-    <h4>Cloud & Infra</h4>
-    <p>
-      AWS (CDK, EC2, EventBridge, DynamoDB, Lambda, Batch, IAM, S3, CloudFormation, CloudWatch), Kubernetes,
-      Docker, MS-SQL
-    </p>
+    <h4>Backend & Infrastructure</h4>
+    <p>Distributed Systems, Event-Driven Systems, Caching, Fault Tolerance, CI/CD, IaC</p>
   </div>
   <div class="role skill-card">
-    <h4>Frameworks & Libs</h4>
-    <p>Spring Boot, React, Node.js, Flask, JUnit, Material-UI</p>
+    <h4>Cloud & Databases</h4>
+    <p>AWS Lambda, DynamoDB, SNS, EventBridge, S3, CDK, CloudFormation, IAM, CloudWatch</p>
+  </div>
+  <div class="role skill-card">
+    <h4>AI & LLMs</h4>
+    <p>AI Agents, LLM Evaluation, Context Engineering, Prompt Engineering, Amazon Bedrock</p>
+  </div>
+  <div class="role skill-card">
+    <h4>Frameworks & Tools</h4>
+    <p>Spring Boot, Node.js, React, JUnit</p>
   </div>
 </div>
